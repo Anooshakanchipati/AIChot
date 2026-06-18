@@ -1,0 +1,2 @@
+# AIChot
+AI Event planner
